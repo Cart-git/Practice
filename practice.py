@@ -1,1 +1,2 @@
-print("hello world")
+print("llo globe")
+a = 1+1
